@@ -21,7 +21,7 @@ Everything is **off** until a host switches it on. With `pix.enable` unset the m
 
 ```nix
 {
-  inputs.nixpix.url = "git+https://git.corbet.ch/corbet-nix/nixpix-corbet-ch.git";
+  inputs.nixpix.url = "git+https://git.corbet.ch/corbet-nix/nixpix.git";
   inputs.nixpix.inputs.nixpkgs.follows = "nixpkgs";
 }
 ```
