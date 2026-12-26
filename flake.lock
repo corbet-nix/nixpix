@@ -3,16 +3,16 @@
     "cimx-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1798112709,
-        "narHash": "sha256-H3QMeq9oXGyuq9ll+L44IMBdHSU4zlsCKgNqAV+4CWo=",
+        "lastModified": 1798198182,
+        "narHash": "sha256-skc49gG5Nfhcq23Bq5Asbl+2KzG4c8J2DLT7wZ6ZMd0=",
         "ref": "refs/heads/main",
-        "rev": "684bb1b2594972ba2a4066ec127bd158d89590c8",
-        "revCount": 298,
+        "rev": "038e239ccaba240431c1dcfcfe7ea7b55f1991ab",
+        "revCount": 302,
         "type": "git",
         "url": "https://git.corbet.ch/corbet-libre/cimx.git"
       },
       "original": {
-        "rev": "684bb1b2594972ba2a4066ec127bd158d89590c8",
+        "rev": "038e239ccaba240431c1dcfcfe7ea7b55f1991ab",
         "type": "git",
         "url": "https://git.corbet.ch/corbet-libre/cimx.git"
       }

@@ -9,7 +9,7 @@
     # the released binaries (pkgs/cimx), not built from this. Not a flake (the repository has none); its revision is pinned to the release commit
     # and changes together with version and hashes in pkgs/cimx.
     cimx-src = {
-      url = "git+https://git.corbet.ch/corbet-libre/cimx.git?rev=684bb1b2594972ba2a4066ec127bd158d89590c8";
+      url = "git+https://git.corbet.ch/corbet-libre/cimx.git?rev=038e239ccaba240431c1dcfcfe7ea7b55f1991ab";
       flake = false;
     };
   };
